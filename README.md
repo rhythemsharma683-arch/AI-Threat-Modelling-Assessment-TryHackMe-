@@ -1,4 +1,4 @@
-# AI-Threat-Modelling-Assessment-TryHackMe-
+# AI-Threat-Modelling-Assessment-TryHackMe
 # Overview
 Completed an interactive AI security assessment focused on identifying and mitigating security risks in AI-powered applications. Applied structured threat modelling techniques to evaluate attack surfaces and recommend security controls for AI systems.
 # Topics Covered
