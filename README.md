@@ -8,7 +8,6 @@ Completed an interactive AI security assessment focused on identifying and mitig
 - Prompt Injection
 - Data Poisoning
 # Skills Gained 
-- Topic covered task 1
 - AI Threat Modelling
 - Attack Surface Analysis
 - AI Security Fundamentals
@@ -17,4 +16,4 @@ Completed an interactive AI security assessment focused on identifying and mitig
 # Platform
 - TryHackMe - AI Threat Modelling Assessment (https://tryhackme.com/room/aithreatmodellingassessment?utm_campaign=social_share&utm_medium=social&utm_content=share-completed-room&utm_source=copy&sharerId=69c948f77b05e27f45701124)
 # Status 
-- Completed (100)
+- Completed (100%)
